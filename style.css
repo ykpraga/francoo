@@ -1,0 +1,951 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --fundo-cinema: #0b0b0d;
+    --fundo-card:#1e1e24;
+    --branco: aliceblue;
+    --cinza:rgb(117, 117, 117);
+    --brilho: rgb(0, 0, 0);
+}
+
+html{
+  background-color: #111111;
+}
+
+body {
+    background-color: #000000;
+    color: white;
+    animation: fadeInPage 0.6s ease-out forwards;
+}
+
+@keyframes fadeInPage{
+  from{
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.menu {
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    background-color: rgb(99, 99, 99, 0.75);
+    text-align: center;
+    z-index: 1000;
+    font-family: "Host Grotesk", sans-serif;
+}
+
+.link {
+    text-decoration: none;
+    font-family: "UnifrakturMaguntia", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin: 0 20px;
+    color: aliceblue;
+}
+
+.vitrine{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    max-width: 1400px;
+    padding: 40px;
+    gap: 40px;
+    margin: 0 auto;
+    background-color: var(--fundo-cinema);
+}
+
+.ordem{
+    padding: 40px;
+    border: 3px solid #ffffff;
+    border-radius: 12px;
+    font-family: "Host Grotesk", sans-serif;
+    background-color: var(--fundo-card);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-height: 360px;
+    justify-content: space-between;
+    width: 200px;
+    transition: transform 0.5s ease;
+    align-items: center;
+}
+
+.ordem:hover{
+    transform: translateY(-15px);
+    border-color: var(--brilho);
+    box-shadow: 0 12px 25px whitesmoke;
+}
+
+.ordem:hover .foto-temp{
+    border-color: var(--brilho);
+    box-shadow: 0 12px 25px rgba(245, 245, 245, 0.229);
+    transition: transform 0.5s ease;
+}
+
+.foto-temp {
+    width: 100%;
+    height: 160px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 3px solid var(--branco);
+}
+
+.titulo{
+    font-family:  "UnifrakturMaguntia", cursive;
+    text-align: center;
+    letter-spacing: 3px;
+    color:var(--branco);
+    font-size: 1.8rem;
+    margin-top: 10px;
+}
+
+button{
+   background-color: var(--cinza);
+   padding: 10px;
+   border-radius: 10px;
+   color: aliceblue;
+   border: none;
+}
+
+button:active{
+    transform: scale(0.90);
+}
+
+
+
+
+
+
+
+
+
+
+.vitrine2{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    max-width: 1400px;
+    padding: 40px;
+    gap: 40px;
+    margin: 0 auto;
+    background: #d10000;
+    background: linear-gradient(90deg, rgba(209, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 100%);
+}
+
+.ordem2{
+    padding: 40px;
+    border: 3px solid #ffffff;
+    border-radius: 12px;
+    font-family: "Host Grotesk", sans-serif;
+    background: #440000;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-height: 360px;
+    justify-content: space-between;
+    width: 200px;
+    transition: transform 0.5s ease;
+    align-items: center;
+}
+
+.menu2{
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    background-color: rgba(156, 0, 0, 0.75);
+    text-align: center;
+    z-index: 1000;
+    font-family: "Host Grotesk", sans-serif;
+}
+
+.ordem2:hover{
+    transform: translateY(-15px);
+    border-color: rgb(0, 0, 0);
+    box-shadow: 0 12px 25px rgb(255, 255, 255);
+}
+
+.ordem2:hover .foto-pg{
+    border-color: var(--brilho);
+    box-shadow: 0 12px 25px rgba(245, 245, 245, 0.229);
+    transition: transform 0.5s ease;
+}
+
+.foto-pg {
+    width: 100%;
+    height: 160px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 3px solid var(--branco);
+}
+
+.calamida {
+  background-image: linear-gradient(to right, #b94141 0%, #5c0404 51%, #e96262 100%);
+}
+
+.calamida {
+  margin: 10px;
+  padding: 15px 45px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  border-radius: 10px;
+  display: block;
+  outline: none;
+  border: none;
+  box-shadow: 0 0 20px #000000;
+}
+
+.calamida:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
+
+a{
+    text-decoration: none !important; 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.menu3{
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    background-color: rgba(7, 105, 69, 0.75);
+    text-align: center;
+    z-index: 1000;
+    font-family: "Host Grotesk", sans-serif;
+}
+
+.vitrine3{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    max-width: 1400px;
+    padding: 40px;
+    gap: 40px;
+    margin: 0 auto;
+    background: #00d15b;
+    background: linear-gradient(90deg, rgba(0, 209, 91, 1) 0%, rgba(0, 0, 0, 1) 100%);
+}
+
+.ordem3{
+    padding: 40px;
+    border: 3px solid #ffffff;
+    border-radius: 12px;
+    font-family: "Host Grotesk", sans-serif;
+    background: #004044;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-height: 360px;
+    justify-content: space-between;
+    width: 200px;
+    transition: transform 0.5s ease;
+    align-items: center;
+}
+
+.ordem3:hover{
+    transform: translateY(-15px);
+    border-color: rgb(0, 0, 0);
+    box-shadow: 0 12px 25px rgb(255, 255, 255);
+}
+
+.ordem3:hover .foto-osni{
+    border-color: var(--brilho);
+    box-shadow: 0 12px 25px rgba(245, 245, 245, 0.229);
+    transition: transform 0.5s ease;
+}
+
+.foto-osni {
+    width: 100%;
+    height: 160px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 3px solid var(--branco);
+}
+
+.bosni {
+  background-image: linear-gradient(to right, #62e98f 0%, #044f5c 51%, #62e962 100%);
+}
+
+.bosni {
+  margin: 10px;
+  padding: 15px 45px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  border-radius: 10px;
+  display: block;
+  outline: none;
+  border: none;
+  box-shadow: 0 0 20px #000000;
+}
+
+.bosni:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+.menu4{
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    background-color: rgba(61, 139, 31, 0.75);
+    text-align: center;
+    z-index: 1000;
+    font-family: "Host Grotesk", sans-serif;
+}
+
+.vitrine4{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    max-width: 1400px;
+    padding: 40px;
+    gap: 40px;
+    margin: 0 auto;
+    background: #3bed00;
+    background: linear-gradient(90deg, rgba(59, 237, 0, 1) 0%, rgba(0, 0, 0, 1) 100%);
+}
+
+.ordem4{
+    padding: 40px;
+    border: 3px solid #ffffff;
+    border-radius: 12px;
+    font-family: "Host Grotesk", sans-serif;
+    background: #245402;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-height: 360px;
+    justify-content: space-between;
+    width: 200px;
+    transition: transform 0.5s ease;
+    align-items: center;
+}
+
+.ordem4:hover{
+    transform: translateY(-15px);
+    border-color: rgb(0, 0, 0);
+    box-shadow: 0 12px 25px rgb(255, 255, 255);
+}
+
+.ordem4:hover .foto-sdol{
+    border-color: var(--brilho);
+    box-shadow: 0 12px 25px rgba(245, 245, 245, 0.229);
+    transition: transform 0.5s ease;
+}
+
+.foto-sdol{
+    width: 100%;
+    height: 160px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 3px solid var(--branco);
+}
+
+.bsdol {
+  background-image: linear-gradient(to right, #00ff0d 0%, #1e6327 51%, #1a9b00 100%);
+}
+
+.bsdol {
+  margin: 10px;
+  padding: 15px 45px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  border-radius: 10px;
+  display: block;
+  outline: none;
+  border: none;
+  box-shadow: 0 0 20px #052900;
+}
+
+.bsdol:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+.menu5{
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    background-color: rgba(102, 0, 0, 0.75);
+    text-align: center;
+    z-index: 1000;
+    font-family: "Host Grotesk", sans-serif;
+}
+
+.vitrine5{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    max-width: 1400px;
+    padding: 40px;
+    gap: 40px;
+    margin: 0 auto;
+    background: #ff0000;
+    background: linear-gradient(90deg, rgba(255, 0, 0, 1) 0%, rgba(92, 0, 0, 1) 100%);
+}
+
+.ordem5{
+    padding: 40px;
+    border: 3px solid #ffffff;
+    border-radius: 12px;
+    font-family: "Host Grotesk", sans-serif;
+    background: #540202;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-height: 360px;
+    justify-content: space-between;
+    width: 200px;
+    transition: transform 0.5s ease;
+    align-items: center;
+}
+
+.ordem5:hover{
+    transform: translateY(-15px);
+    border-color: rgb(0, 0, 0);
+    box-shadow: 0 12px 25px rgb(255, 255, 255);
+}
+
+.ordem5:hover .foto-hex{
+    border-color: var(--brilho);
+    box-shadow: 0 12px 25px rgba(245, 245, 245, 0.229);
+    transition: transform 0.5s ease;
+}
+
+.foto-hex{
+    width: 100%;
+    height: 160px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 3px solid var(--branco);
+}
+
+.bhex {
+  background-image: linear-gradient(to right, #8E0E00 0%, #330f0f 51%, #8E0E00 100%);
+}
+
+.bhex {
+  margin: 10px;
+  padding: 15px 45px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  box-shadow: 0 0 20px #000000;
+  border-radius: 10px;
+  display: block;
+  outline: none;
+  border: none;
+}
+
+.bhex:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+.menu6{
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    background-color: rgba(102, 0, 0, 0.75);
+    text-align: center;
+    z-index: 1000;
+    font-family: "Host Grotesk", sans-serif;
+}
+
+.vitrine6{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    max-width: 1400px;
+    padding: 40px;
+    gap: 40px;
+    margin: 0 auto;
+    background: #ff0000;
+    background: linear-gradient(90deg, rgba(255, 0, 0, 1) 0%, rgba(92, 0, 0, 1) 100%);
+}
+
+.ordem6{
+    padding: 40px;
+    border: 3px solid #ffffff;
+    border-radius: 12px;
+    font-family: "Host Grotesk", sans-serif;
+    background: #540202;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-height: 360px;
+    justify-content: space-between;
+    width: 200px;
+    transition: transform 0.5s ease;
+    align-items: center;
+}
+
+.ordem6:hover{
+    transform: translateY(-15px);
+    border-color: rgb(0, 0, 0);
+    box-shadow: 0 12px 25px rgb(255, 255, 255);
+}
+
+.ordem6:hover .foto-psik{
+    border-color: var(--brilho);
+    box-shadow: 0 12px 25px rgba(245, 245, 245, 0.229);
+    transition: transform 0.5s ease;
+}
+
+.foto-psik{
+    width: 100%;
+    height: 160px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 3px solid var(--branco);
+}
+
+.bpsik {
+  background-image: linear-gradient(to right, #8E0E00 0%, #330f0f 51%, #8E0E00 100%);
+}
+
+.bpsik {
+  margin: 10px;
+  padding: 15px 45px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  box-shadow: 0 0 20px #000000;
+  border-radius: 10px;
+  display: block;
+  outline: none;
+  border: none;
+}
+
+.bpsik:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
+
+.bfranc {
+  background-image: linear-gradient(to right, #f84f00 0%, #960b0b 51%, #dd4103 100%);
+}
+
+.bfranc {
+  margin: 10px;
+  padding: 15px 45px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  box-shadow: 0 0 20px #000000;
+  border-radius: 10px;
+  display: block;
+  outline: none;
+  border: none;
+}
+
+.bfranc:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
+
+
+
+
+footer{
+  text-align: center;
+}
+
+.container-chat {
+    max-width: 550px;
+    margin: 20px auto;
+    height: 75vh;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(243, 138, 18);
+    border-radius: 11px;
+    border: 1px solid rgb(255, 255, 255); 
+    overflow: hidden;
+}
+
+.janela-mensagens {
+    flex: 1;
+    padding: 20px;
+    background-size: cover;
+    text-align: center;
+    margin: 0 auto;
+    font-family: "Host Grotesk", sans-serif;
+}
+
+
+.mensagem {
+    max-width: 75%;
+    padding: 12px 16px;
+    border-radius: 100px;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    border: 3px solid rgb(255, 255, 255);
+    font-family: "Host Grotesk", sans-serif;
+    background-color: rgb(180, 12, 34);
+}
+
+.mensagem.usuario {
+    background-color: rgb(32, 0, 0);
+    color: whitesmoke;
+    align-self: flex-end;
+    font-family: "Host Grotesk", sans-serif;;
+}
+
+.formulario-envio {
+    display: flex;
+    padding: 15px;
+    background-color: rgb(146, 9, 27);
+    gap: 10px;
+    font-family:" Host Grotesk", sans-serif;
+}
+
+.formulario-envio input {
+    flex: 1;
+    padding: 12px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 8px;
+    color: rgb(0, 0, 0);
+    outline: none;
+    font-family: "Host Grotesk", sans-serif;
+}
+
+
+.formulario-envio button {
+    padding: 0 20px;
+    background-color: rgb(218, 124, 18);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-family: "Host Grotesk", sans-serif;
+}
+
+.formulario-envio button:hover {
+    background-color: rgb(95, 0, 0);
+}
+
+.menu7{
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    background-color: rgba(247, 167, 102, 0.75);
+    text-align: center;
+    z-index: 1000;
+}
+
+
+
+
+
+
+
+
+
+.francoo {
+ display: flex;              
+  flex-direction: row;
+  justify-content: space-between; 
+  align-items: center;          
+  position: relative;          
+  min-height: 85vh;
+  padding: 60px 40px ;
+  text-align: center;
+  box-sizing: border-box;
+  background: #d41c1c;
+  background: linear-gradient(90deg,rgba(212, 28, 28, 1) 0%, rgb(199, 133, 26) 50%, rgb(224, 40, 40) 100%);
+ }
+
+.esquerdo{
+   width: 35%;
+   text-align: center;
+   height: 400px;
+   padding: 20px;
+   font-family: "Host Grotesk", sans-serif;
+
+}
+
+.franc-titulo {
+  font-family: "UnifrakturMaguntia", cursive;
+  font-size: 5rem;
+  color: orange;
+  margin: 0;
+  letter-spacing: 10px;
+  text-shadow: 4px 4px 0px rgba(255, 255, 255, 0.514);
+  animation: jello 1.6s infinite;
+}
+
+@keyframes jello{
+    0% { transform: scale(1, 1); }
+    25% { transform: scale(1.1, 0.9); }
+    50% { transform: scale(0.9, 1.1); }
+    75% { transform: scale(1.05, 0.95); }
+    100% { transform: scale(1, 1); }
+}
+  
+.franc-subtitulo {
+  color: white;
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 15px 0 30px 0;
+  font-family: "Host Grotesk", sans-serif;
+}
+
+.franco-front {
+  position: absolute;
+  bottom: 0;      
+  left: 50%;          
+  transform: translateX(-50%); 
+  height: 90%;       
+  max-height: 700px;
+  z-index: 1;         
+  filter: drop-shadow(0px 20px 10px rgba(255, 255, 255, 0.521)); 
+  font-family: "Host Grotesk", sans-serif;
+}
+
+
+.direito{
+  display: flex;
+  flex-direction: column;
+   width: 35%;
+   text-align: center;
+   height: 400px;
+   padding: 10px;
+   gap: 100px;
+   align-items: center;
+   margin-top: 0;
+   font-family: "Host Grotesk", sans-serif;
+}
+
+.bloco-balao {
+  display:flex;
+  flex-direction: column;
+  position: relative;
+  margin-bottom: 30px;
+  background: rgb(223, 149, 13);
+  color: white;
+  padding: 18px 28px;
+  border-radius: 60px;
+  font-weight: bold;
+  width: 350px;
+  font-size: 1.15rem;
+  border: 4px solid white;
+  box-shadow: 6px 6px 10px rgb(255, 255, 255);
+  transform: rotate(-4deg);
+  transition: all 0.3s ease;
+  font-family: "Host Grotesk", sans-serif;
+}
+
+.btn-principal {
+  background: rgb(228, 154, 18);
+  color: #ffffff;
+  font-family: "UnifrakturMaguntia", cursive;
+  font-size: 1.4rem;
+  padding: 12px 35px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgb(255, 255, 255);
+  transition: transform 0.2s ease, 0.2s ease;
+  width: 250px;
+}
+
+.secao-perfil {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+  gap: 60px;
+  align-items: center;
+  background: rgb(202, 111, 6);
+  padding: 40px;
+  border-radius: 24px;
+  font-family: "Host Grotesk", sans-serif;
+}
+
+.perfil-moldura {
+  overflow: hidden;
+  border-radius: 16px;
+  border: 4px solid white;
+  box-shadow: 0 0 30px rgb(255, 255, 255);
+  cursor: pointer;
+  position: relative;
+ transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.perfil-foto {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+
+.perfil-moldura:hover .perfil-foto {
+  transform: scale(1.08) rotate(3deg); 
+  filter: brightness(1.15) contrast(1.05);
+}
+
+.perfil-moldura:hover {
+  border-color: white;
+  box-shadow: 0 0 40px rgba(244, 179, 26, 0.932);
+}
+
+.perfil-texto h2 {
+  font-family: "UnifrakturMaguntia", cursive;
+  font-size: 2.8rem;
+  color: rgb(230, 191, 154);
+  margin-top: 0;
+  letter-spacing: 2px;
+}
+
+.perfil-texto p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: white;
+}
+
+
+.btn-principal:hover {
+  transform: translateY(-4px);
+  background-color: rgb(155, 32, 1);
+}
+
+
+.btn-principal:active {
+  transform: translateY(1px) scale(0.95);
+}
+
+
+.cadastro {
+    font-style: normal;
+    font-size: 20px;
+    color: rgb(250, 175, 89);
+    letter-spacing: 5px;
+    text-align: center;
+
+}
+
+.cadastro h1 {
+    font-weight: 400;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.cadastro input {
+  font-family: "Host Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    border: 2px solid #ffa228;
+    border-radius: 30px;
+    width: 500px;
+    padding: 13px;
+    margin: 1px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+
+
+.cadastro button {
+    background-color: #fdd6aa;
+    font-family: "Host Grotesk", sans-serif;
+    font-size: 20px;
+    color: rgb(255, 179, 37);
+    letter-spacing: 5px;
+    border: 2px solid #5a0000;
+    border-radius: 30px;
+    width: 400px;
+    padding: 15px;
+    margin: 10px auto 25px auto;
+    cursor: pointer;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+
+
+.cadastro button:hover {
+    transform: scale(1.05);
+    background-color: #ffd28e;
+}
+
+
+.cadastro #resposta {
+    text-align: center;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Notable&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap');
